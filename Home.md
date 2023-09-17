@@ -89,10 +89,9 @@ Select a timezone from the dropdown
 Click "Apply" to see changes
 
 # Credits
-JavaScript code 
-written by 
-Chidiebere Tasieobi
-Developer at Tascomm Technologies
-tasiecc@tascommtechnologies.com
+### JavaScript code written by 
+* Chidiebere Tasieobi
+* Full Stack Developer and Freelancer
+* tasiecc@tascommtechnologies.com
 
 Let me know if you would like any changes or have additional questions!
